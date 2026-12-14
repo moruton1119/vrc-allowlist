@@ -74,9 +74,9 @@ function syncAllowlist() {
     return;
   }
 
-  const user = Session.getActiveUser().getEmail() || 'スプレッドシート';
+  // 公開リポジトリのコミットメッセージに残るため、実行者のメールアドレスは含めない
   const payload = {
-    message: `名簿シートから許可リストを更新 (${names.length}名, 実行: ${user})`,
+    message: `名簿シートから許可リストを更新 (${names.length}名)`,
     content: Utilities.base64Encode(body, Utilities.Charset.UTF_8),
     branch: CONFIG.BRANCH,
   };
