@@ -13,7 +13,7 @@
 
 const CONFIG = {
   SHEET_NAME: 'カフェイベント名簿一覧',
-  NAME_HEADER: 'VRChat名',   // 1 行目の見出し。見つからなければ FALLBACK_COLUMN を使う
+  NAME_HEADER: 'VRCユーザーネーム', // 1 行目の見出し。見つからなければ FALLBACK_COLUMN を使う
   FALLBACK_COLUMN: 1,          // A 列
   HEADER_ROWS: 1,
   OWNER: 'moruton1119',
