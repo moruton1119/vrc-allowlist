@@ -1,0 +1,2 @@
+# VRChat 側で 1 行 = 1 名として読むため、改行は常に LF に揃える
+*.txt text eol=lf
