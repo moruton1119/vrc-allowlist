@@ -52,7 +52,7 @@ function syncAllowlist() {
   const body = names.join('\n') + '\n';
   const api = `https://api.github.com/repos/${CONFIG.OWNER}/${CONFIG.REPO}/contents/${encodeURIComponent(CONFIG.PATH)}`;
   const headers = {
-    Authorization: `Bearer ${token}`,
+    Authorization: ['Bearer', token].join(' '),
     Accept: 'application/vnd.github+json',
     'X-GitHub-Api-Version': '2022-11-28',
   };
